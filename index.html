@@ -1,1 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">Tic<span>Tac</span>Toe</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how">How to Play</a>
+      <a href="game.html" class="btn btn-small">Play</a>
+    </nav>
+  </header>
 
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>The classic game,<br />reimagined.</h1>
+        <p>A clean, fast, no-nonsense Tic Tac Toe. Play against a friend on the same screen or test yourself against the computer.</p>
+        <a href="game.html" class="btn">Start Playing</a>
+      </div>
+      <div class="hero-art">
+        <div class="mini-board">
+          <span class="x">X</span><span></span><span class="o">O</span>
+          <span></span><span class="x">X</span><span></span>
+          <span class="o">O</span><span></span><span class="x">X</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <h2>Features</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="icon">👥</div>
+          <h3>Two Players</h3>
+          <p>Pass and play with a friend on the same device.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🤖</div>
+          <h3>Play the Computer</h3>
+          <p>A simple opponent that blocks, wins, and keeps you honest.</p>
+        </div>
+        <div class="card">
+          <div class="icon">📊</div>
+          <h3>Score Tracking</h3>
+          <p>Wins and draws are counted across the whole session.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="how">
+      <h2>How to Play</h2>
+      <ol>
+        <li>Pick a mode — two players or against the computer.</li>
+        <li>X always goes first. Tap any empty square to place your mark.</li>
+        <li>Get three in a row — across, down, or diagonally — to win.</li>
+        <li>All nine squares filled with no winner? That's a draw.</li>
+      </ol>
+      <a href="game.html" class="btn">Play Now</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built with plain HTML, CSS and JavaScript.</p>
+  </footer>
+</body>
+</html>
