@@ -31,6 +31,10 @@ function render() {
   cells.forEach((cell, i) => {
     cell.textContent = board[i];
     cell.className = "cell" + (board[i] ? " " + board[i].toLowerCase() : "");
+    cell.setAttribute(
+      "aria-label",
+      "Row " + (Math.floor(i / 3) + 1) + ", column " + (i % 3 + 1) + (board[i] ? ", " + board[i] : ", empty")
+    );
     cell.disabled = locked || board[i] !== "";
   });
 }
