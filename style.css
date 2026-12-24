@@ -202,7 +202,10 @@ footer {
 
 @media (max-width: 600px) {
   .hero h1 { font-size: 36px; }
-  .board { grid-template-columns: repeat(3, 88px); grid-template-rows: repeat(3, 88px); }
+  .board {
+    grid-template-columns: repeat(3, min(88px, calc((100vw - 80px) / 3)));
+    grid-template-rows: repeat(3, min(88px, calc((100vw - 80px) / 3)));
+  }
   .nav { padding: 16px 5vw; }
   .nav nav { gap: 14px; }
 }
